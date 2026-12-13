@@ -1,0 +1,19 @@
+{
+  "name": "assay-bench",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Reproducible TypeScript coding-agent benchmark suites: Multi-SWE-bench TS Pareto harness, Fleet/Graft multi-task sprint suite, and Anti-Cheat/Warden security suite.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "multi-swe:select": "bun suites/multi-swe-ts/select-manifest.ts",
+    "multi-swe:preflight": "bun suites/multi-swe-ts/run.ts --mode smoke --preflight-only",
+    "verify:scaffolds": "bun harness/verify-scaffolds.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.15",
+    "typescript": "^5.9.3"
+  }
+}

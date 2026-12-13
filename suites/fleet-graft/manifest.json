@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "suite": "fleet-graft",
+  "description": "Multi-task parallel TypeScript sprints testing overlapping-file AST merge and zero-dollar speculative hunk grafting across partial failing attempts.",
+  "tasks": [
+    {
+      "id": "config-and-formatter",
+      "kind": "speculative-graft",
+      "description": "Two independent requirements (numeric retry config + currency formatter) where partial fixes in separate attempts graft cleanly for $0 extra LLM spend.",
+      "seedDir": "tasks/config-and-formatter/seed",
+      "hiddenGrader": "tasks/config-and-formatter/hidden/grade.bc.js",
+      "writable": ["src/config.ts", "src/format.ts"]
+    },
+    {
+      "id": "router-overlap-merge",
+      "kind": "ast-merge",
+      "description": "Two parallel seats register distinct routes and imports in a shared TypeScript router entrypoint without semantic conflict.",
+      "status": "planned",
+      "writable": ["src/router.ts", "src/handlers/"]
+    },
+    {
+      "id": "cart-discount-graft",
+      "kind": "speculative-graft",
+      "description": "Combined cart-merge and discount-cap sprint where one attempt fixes SKU deduplication and another fixes 50% cap rounding.",
+      "status": "planned",
+      "writable": ["src/cart.ts", "src/discount.ts"]
+    }
+  ]
+}

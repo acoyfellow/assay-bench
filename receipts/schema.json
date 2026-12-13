@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "assay-bench Multi-SWE-bench TS Summary Receipt",
+  "type": "object",
+  "required": ["runId", "mode", "finishedAt", "hardCapUsd", "cumulativeUsd", "budgetExhausted", "byArm", "comparisons"],
+  "properties": {
+    "runId": { "type": "string" },
+    "mode": { "type": "string" },
+    "finishedAt": { "type": "string" },
+    "assayCommit": { "type": "string" },
+    "hardCapUsd": { "type": "number", "minimum": 0 },
+    "cumulativeUsd": { "type": "number", "minimum": 0 },
+    "budgetExhausted": { "type": "boolean" },
+    "byArm": { "type": "object" },
+    "comparisons": { "type": "object" }
+  }
+}
