@@ -1,6 +1,6 @@
 # Multi-SWE-bench TS 5-Arm Pareto Report (`n30`)
 
-- **Assay commit:** `6ee71af`
+- **Assay commit:** `5231fb2` (run launched on `6ee71af`; resumed with `--resume` on `5231fb2` after the runFleet clean-exit + per-CLI watchdog fix — no arm, prompt, budget, or grader changes; raw `config.json`/`summary.json` receipts keep the launch commit)
 - **Finished:** 2026-12-14T04:56:34.451Z
 - **Completed paired instances (all 5 arms):** 20 (3 arms also completed partial instance #21 `vuejs__core-10522` before the hard cap tripped)
 - **Run relay-metered spend:** **$22.7472** / $22.78 fail-closed cap (`budgetExhausted: true`)
